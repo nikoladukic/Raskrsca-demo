@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteRule ^(?:blog(?:/[a-z0-9-]+)?|urednistvo)/?$ index.html [L]
+
+<IfModule mod_headers.c>
+  Header set X-Robots-Tag "noindex" "expr=%{REQUEST_URI} =~ m#^/urednistvo/?$#"
+</IfModule>

@@ -1,0 +1,18 @@
+{
+  "name": "raskrsca-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "dev:api": "php -d upload_max_filesize=5M -d post_max_size=6M -S 127.0.0.1:8787 -t public",
+    "build": "vite build",
+    "build:netlify": "vite build --mode netlify --outDir dist-netlify",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^5.4.10",
+    "lucide-react": "^0.468.0"
+  }
+}
